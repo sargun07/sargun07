@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hello!!
 
-<!--
-**sargun07/sargun07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m Sargunpreet — an engineer interested in machine learning, optimization, and intelligent systems.
 
-Here are some ideas to get you started:
+I enjoy solving complex problems and building practical solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently working on DAv3c benchmarking for Max-Cut and QUBO problems.
+
+Also exploring how attention layers in large language models capture phrase structures.
+
+Mainly working with Python, SQL, PyTorch, TensorFlow, Kafka, Flink, Redis, Docker, and Flask.
+
+### A few side quests
+- recently quit coffee ☕
+- trying to get into running and bouldering
